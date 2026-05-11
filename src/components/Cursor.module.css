@@ -1,0 +1,26 @@
+.ring {
+  position: fixed;
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid var(--accent);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transition: left 0.12s ease, top 0.12s ease;
+  mix-blend-mode: difference;
+}
+
+.dot {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transition: left 0.04s ease, top 0.04s ease;
+}
+
+@media (max-width: 768px) {
+  .ring, .dot { display: none; }
+}
